@@ -1,0 +1,13 @@
+INSERT INTO bank_transaction
+(account_number, transaction_type, description, amount, balance_after, channel, reference_id, transaction_date)
+VALUES
+    ('SBIN00012345','CREDIT','Salary Credit – January',65000,125000,'NEFT','NEFT001',NOW()-INTERVAL 28 DAY),
+    ('SBIN00012345','DEBIT','House Rent – January',18000,107000,'UPI','UPI002',NOW()-INTERVAL 27 DAY),
+    ('SBIN00012345','DEBIT','Grocery – DMart',2450.50,104549.50,'UPI','UPI003',NOW()-INTERVAL 25 DAY),
+    ('SBIN00012345','DEBIT','Electricity Bill – BESCOM',1680,102869.50,'UPI','UPI004',NOW()-INTERVAL 24 DAY),
+    ('SBIN00012345','DEBIT','ATM Withdrawal',5000,97869.50,'ATM','ATM005',NOW()-INTERVAL 20 DAY),
+    ('SBIN00012345','CREDIT','Savings Interest',425.75,98295.25,'BANK','INT006',NOW()-INTERVAL 18 DAY),
+    ('SBIN00012345','DEBIT','Amazon Purchase',3299,94996.25,'UPI','UPI007',NOW()-INTERVAL 14 DAY),
+    ('SBIN00012345','DEBIT','Fuel – HP Petrol Pump',2200,92796.25,'UPI','UPI008',NOW()-INTERVAL 10 DAY),
+    ('SBIN00012345','DEBIT','Zomato Order',540,92256.25,'UPI','UPI009',NOW()-INTERVAL 5 DAY),
+    ('SBIN00012345','DEBIT','Medical – Apollo',1240,91016.25,'UPI','UPI010',NOW()-INTERVAL 3 DAY);

@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: jasper-bank-report
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/jasper_bank_db
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
+
+server:
+  port: 8080
